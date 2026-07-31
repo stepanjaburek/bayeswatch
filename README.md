@@ -1,4 +1,4 @@
-# bayeswatch  🏖️ <img src="static/logo.png" align="right" width="140" />
+# bayeswatch  🏖️ <img src="static/logo_lobster.png" align="right" width="140" />
 
 > Watch some nice MCMC animations while your bayesian model samples.
 
