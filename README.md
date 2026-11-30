@@ -114,4 +114,4 @@ You can switch between algorithms using the buttons at the top of the viewer. Or
 
 - [Chi Feng](https://chi-feng.github.io/mcmc-demo/) for the MCMC visualisations
 - Richard McElreath for `rethinking` and making me understand Bayesian stats a bit better
-- Claude Code for building around 95% of the package
+- Claude Code and Google Antigravity
