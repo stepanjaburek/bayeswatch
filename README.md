@@ -2,7 +2,7 @@
 
 > Watch some nice MCMC animations while your bayesian model samples.
 
-This (mostly vibecoded) R package **bayeswatch** opens the amazing [Chi Feng's interactive MCMC demo](https://github.com/chi-feng/mcmc-demo) in your RStudio/Positron viewer pane when your `brms` or `rethinking` model starts running, so you can kill time with some cool visuals while waiting for it to sample.
+This R package **bayeswatch** opens the amazing [Chi Feng's interactive MCMC demo](https://github.com/chi-feng/mcmc-demo) in your RStudio/Positron viewer pane when your `brms` or `rethinking` model starts running, so you can kill time with some cool visuals while waiting for it to sample.
 
 ---
 
@@ -115,9 +115,3 @@ You can switch between algorithms using the buttons at the top of the viewer. Or
 - [Chi Feng](https://chi-feng.github.io/mcmc-demo/) for the MCMC visualisations
 - Richard McElreath for `rethinking` and making me understand Bayesian stats a bit better
 - Claude Code for building around 95% of the package
-
-## License
-
-MIT - do whatever you want with it. 
-
-But probaby don't use it for any important modelling (because its vibecoded, you know)
